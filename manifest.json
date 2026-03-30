@@ -1,0 +1,13 @@
+{
+  "packages": [
+    {
+      "name": "prisma-engines",
+      "version": "6.19.2",
+      "platform": "windows",
+      "type": "node",
+      "path": "node/prisma/6.19.2/windows/prisma-engines-6.19.2-windows.zip",
+      "install_script": "scripts/install-prisma-engines.ps1",
+      "notes": "Prisma ORM engine binaries for Windows."
+    }
+  ]
+}
